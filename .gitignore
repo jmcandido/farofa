@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.next/
+.vercel/
+data/
+.env*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+*.log
+outputs/*.zip
+outputs/*.jpg
+outputs/*.png
